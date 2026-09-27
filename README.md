@@ -1,6 +1,6 @@
 # 📊 SaaS Churn Prediction Dashboard
 
-An interactive dashboard designed for SaaS Customer Success and Sales teams to identify churn risks, analyze associated profits and losses, and take proactive retention actions.
+An interactive Python dashboard designed for SaaS Customer Success and Sales teams to identify churn risks, analyze associated profits and losses, and take proactive retention actions.
 
 👉 **Live App:** [customer-churn-prediction-dashboard-interactive.streamlit.app](https://customer-churn-prediction-dashboard-interactive.streamlit.app)
 
