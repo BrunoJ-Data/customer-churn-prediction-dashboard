@@ -398,7 +398,8 @@ fig_col3.plotly_chart(fig_c, use_container_width=True) #Étire le graphique pour
 #dataframe_scat= st.dataframe(df_filtre[['current_mrr','satisfaction_avg']])
 satisfation_data = pd.DataFrame({'Customer MRR': df_filtre['current_mrr'],
                                 'satisfaction':df_filtre['satisfaction_avg'],
-                                'Churn risk':df_filtre['churn_proba'] })
+                                'Churn risk':df_filtre['churn_proba'] ,
+                                 'Client ID': df_filtre['client_id']})
 
 fig_d = px.scatter(
     satisfation_data,
@@ -406,6 +407,12 @@ fig_d = px.scatter(
     y='satisfaction',
     title='Customer Satisfaction ',
     color='Churn risk',
+    
+    hover_data={
+        'Client ID': True, # affiche la colonne telle quelle
+        'Churn risk': ':.2f'
+    },
+
     
     color_continuous_scale=[
         '#ffffff',
