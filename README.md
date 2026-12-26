@@ -1,4 +1,4 @@
-# 📊 Interactive Dashboard Churn Prediction 
+# 📊 Interactive Churn Prediction Dashboard
 
 An interactive Python dashboard designed for SaaS Customer Success and Sales teams to identify churn risks, analyze associated profits and losses, and take proactive retention actions.
 
