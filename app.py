@@ -410,7 +410,8 @@ fig_d = px.scatter(
     
     hover_data={
         'Client ID': True, # affiche la colonne telle quelle
-        'Churn risk': ':.2f'
+        'Churn risk': ':.2f',
+        'satisfaction': ':.2f'
     },
 
     
