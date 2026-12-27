@@ -405,7 +405,7 @@ fig_d = px.scatter(
     satisfation_data,
     x='Customer MRR',
     y='satisfaction',
-    title='Customer Satisfaction ',
+    title='Client Satisfaction ',
     color='Churn risk',
     
     hover_data={
